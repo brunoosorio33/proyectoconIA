@@ -1,0 +1,1309 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arko — Tecnología Esencial y Electrónica de Consumo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00374E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B4F6C',
+        'light-on-primary-container': '#8AC0E1',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#4B2C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#684107',
+        'light-on-tertiary-container': '#E6AF6D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131B2E',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9F4',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EAEDFF',
+        'light-surface-container-high': '#E2E7FF',
+        'light-surface-container-highest': '#DAE2FD',
+        'light-on-surface': '#131B2E',
+        'light-surface-variant': '#DCE3EA',
+        'light-on-surface-variant': '#41484D',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#C0C7CE',
+        'light-inverse-surface': '#283044',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#97CDEF',
+        'dark-primary': '#97CDEF',
+        'dark-on-primary': '#00344A',
+        'dark-primary-container': '#0B4F6C',
+        'dark-on-primary-container': '#8AC0E1',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#F5BC79',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#684107',
+        'dark-on-tertiary-container': '#E6AF6D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#0B1326',
+        'dark-surface-dim': '#0B1326',
+        'dark-surface-bright': '#31394D',
+        'dark-surface-container-lowest': '#060E20',
+        'dark-surface-container-low': '#131B2E',
+        'dark-surface-container': '#171F33',
+        'dark-surface-container-high': '#222A3D',
+        'dark-surface-container-highest': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-surface-variant': '#41484D',
+        'dark-on-surface-variant': '#C0C7CE',
+        'dark-outline': '#8A9298',
+        'dark-outline-variant': '#41484D',
+        'dark-inverse-surface': '#DAE2FD',
+        'dark-inverse-on-surface': '#283044',
+        'dark-inverse-primary': '#2A6482',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Geist"', 'sans-serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .accordion-chevron { transform: rotate(180deg); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary selection:text-light-on-secondary">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER STICKY -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-gutter-md">
+
+        <!-- Logotipo Arko (volver al inicio) -->
+        <a href="#inicio" class="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-secondary rounded-sm" aria-label="Arko — Volver al inicio">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <rect x="1" y="1" width="34" height="34" rx="6" class="fill-light-primary stroke-light-primary" stroke-width="1.5"></rect>
+            <path d="M10 26L17.5 10L25 26" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M13 21H22" stroke="#97CDEF" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="25.5" cy="11.5" r="2.5" fill="#316BF3" stroke="#FFFFFF" stroke-width="1.2"></circle>
+          </svg>
+          <span class="font-headline text-headline-md tracking-tight text-light-on-surface">ARKO</span>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#inicio" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Inicio</a>
+          <a href="#productos" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">Productos</a>
+          <a href="#sobre-nosotros" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">Sobre nosotros</a>
+          <a href="#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-secondary transition-colors duration-state-change">FAQ</a>
+        </nav>
+
+        <!-- Acciones: Búsqueda, Carrito y Menú Móvil -->
+        <div class="flex items-center gap-gutter-xs md:gap-gutter-sm">
+          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buscar productos" aria-expanded="false" aria-controls="header-search-bar" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]">search</span>
+          </button>
+
+          <button id="cart-open-btn" type="button" aria-label="Abrir carrito de compra" class="relative inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+            <span id="cart-count-badge" class="absolute top-1 right-1 min-w-4 h-4 px-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-md flex items-center justify-center tabular-nums">0</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change cursor-pointer">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[24px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Barra de búsqueda desplegable -->
+      <div id="header-search-bar" hidden class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-sm flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">search</span>
+          <input id="product-search-input" type="search" placeholder="Buscar smartphones, portátiles, auriculares..." aria-label="Buscar productos en el catálogo" class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+          <button id="search-clear-btn" type="button" class="font-label text-label-md text-light-secondary hover:underline px-gutter-sm py-1 cursor-pointer">Limpiar</button>
+        </div>
+      </div>
+
+      <!-- Menú móvil desplegable -->
+      <nav id="mobile-nav-drawer" hidden aria-label="Navegación móvil" class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#inicio" class="mobile-nav-link px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Inicio</a>
+        <a href="#productos" class="mobile-nav-link px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Productos</a>
+        <a href="#sobre-nosotros" class="mobile-nav-link px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Sobre nosotros</a>
+        <a href="#faq" class="mobile-nav-link px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">FAQ</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION — SLIDER PRINCIPAL -->
+      <section id="inicio" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+          <div class="relative bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+
+            <!-- Slides Container -->
+            <div id="hero-slides" class="relative">
+
+              <!-- DIAPOSITIVA 1: Propuesta de valor general -->
+              <article data-slide="0" class="hero-slide grid grid-cols-1 lg:grid-cols-12 items-center">
+                <div class="lg:col-span-6 p-gutter-lg md:p-gutter-xl lg:p-12 flex flex-col gap-gutter-md md:gap-gutter-lg order-2 lg:order-1">
+                  <span class="inline-flex w-fit items-center gap-gutter-xs px-gutter-sm py-1 rounded-sm bg-light-surface-container text-light-primary font-mono text-mono-sm uppercase">
+                    Ingeniería seleccionada
+                  </span>
+                  <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                    Tecnología esencial diseñada para durar
+                  </h1>
+                  <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                    Seleccionamos portátiles, smartphones y audio de alta fidelidad con garantía oficial de 3 años y envío urgente en 24 horas a toda España.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <a href="#productos" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
+                      <span data-design-text-token="label-lg">Explorar catálogo</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a href="#sobre-nosotros" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change">
+                      <span data-design-text-token="label-lg">Conocer Arko</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-6 h-64 sm:h-80 lg:h-[480px] bg-light-surface-container-low order-1 lg:order-2 overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJqqgBhiSLwmDiks60gY8eVLqedTbIevDWOIN0XkNjCn0B0P_Ue5BDqi3tzhqLk-iasjXF0qQDwiYDq1Gwua7szzmUUZ_1MWdu6pCJsmsqgm6ZwCo-GdC-K0g5mj00F1UDjvX1IEHUMA-LhRJ_GOLD-yCA7AmIpbMwFcdMs8MQYspqUeq26MtHKdrD_cAweUyr262s1_n6tukhuzz6GMSS7TrhdBEcfCiU5xY5-dufR0WAq8yGrjGD" alt="Ecosistema Arko con portátil de aluminio, auriculares ANC, smartphone y smartwatch" class="w-full h-full object-cover">
+                </div>
+              </article>
+
+              <!-- DIAPOSITIVA 2: Promoción destacada -->
+              <article data-slide="1" hidden class="hero-slide grid grid-cols-1 lg:grid-cols-12 items-center">
+                <div class="lg:col-span-6 p-gutter-lg md:p-gutter-xl lg:p-12 flex flex-col gap-gutter-md md:gap-gutter-lg order-2 lg:order-1">
+                  <span class="inline-flex w-fit items-center gap-gutter-xs px-gutter-sm py-1 rounded-sm bg-light-secondary text-light-on-secondary font-mono text-mono-sm uppercase">
+                    Promoción destacada · Hasta -20%
+                  </span>
+                  <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                    Sonido de estudio sin ruido exterior
+                  </h2>
+                  <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                    Llévate los Arko Studio ANC Pro con 50 € de descuento directo y estuche rígido de viaje incluido hasta fin de mes.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <a href="#productos" data-filter-target="Auriculares" class="hero-filter-cta inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
+                      <span>Ver ofertas en audio</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-6 h-64 sm:h-80 lg:h-[480px] bg-light-surface-container-low order-1 lg:order-2 overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2gK2yW59BbmdY3kRD6IEBovMWwmW5WdWMOb0IqagQhn2kixUr5aOe4pgUZHYvONsTQ08OpppgO-7ywTZohpt9vV5c4GDvFnQiGoXzcDtjga9oDlxWEMmW6nbmdZOmJdCAm5S_u9GLrO9lyVz51MnSsk4t27HNAH6tHvl8K2mTA0hmwSCBkomYZSsrnZSlOzh_fzm13aDUnZ9X9CX0Zj9oK239OR3Dwe6VtH6ec8rpWn6CEfK2jQr6kiI" alt="Auriculares inalámbricos Arko Studio ANC Pro sobre soporte de aluminio" class="w-full h-full object-cover">
+                </div>
+              </article>
+
+              <!-- DIAPOSITIVA 3: Últimas novedades y lanzamientos -->
+              <article data-slide="2" hidden class="hero-slide grid grid-cols-1 lg:grid-cols-12 items-center">
+                <div class="lg:col-span-6 p-gutter-lg md:p-gutter-xl lg:p-12 flex flex-col gap-gutter-md md:gap-gutter-lg order-2 lg:order-1">
+                  <span class="inline-flex w-fit items-center gap-gutter-xs px-gutter-sm py-1 rounded-sm bg-light-surface-container text-light-secondary font-mono text-mono-sm uppercase">
+                    Lanzamiento 2026
+                  </span>
+                  <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                    Nueva serie Titan: potencia en titanio
+                  </h2>
+                  <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                    Descubre el nuevo Arko Phone 16 Pro y el Arko Watch Titan S3. Chasis aeroespacial, pantallas OLED LTPO y autonomía para todo el día.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <a href="#productos" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
+                      <span>Descubrir novedades</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-6 h-64 sm:h-80 lg:h-[480px] bg-light-surface-container-low order-1 lg:order-2 overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcxVoWl0q8e5v8YkA7eWvGvfN1j1QwJVevN0wzewXKD89rnr2omdZiaCTwnPAXxn3OuZFxrDngy713oWwPFVHW7rdM6XS3NUhopfMwnG1aqb-o7BBn2d806MplDwsdZnRm7TyRAT9Rmgsi-oXubFFOEWCuu6UCULIdrxfky1Z4aCF48jG5pWdM-Dd4G7WfXTLjrRW9aWNCHEIU1MFwEZJWQSCAvJcjyoS5xS_c14lAAYfmmAw8Ed1-1g" alt="Nuevos dispositivos Arko Phone 16 Pro y Watch Titan S3 en titanio cepillado" class="w-full h-full object-cover">
+                </div>
+              </article>
+
+            </div>
+
+            <!-- Controles e Indicadores del Slider -->
+            <div class="px-gutter-lg md:px-gutter-xl py-gutter-md border-t border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Seleccionar diapositiva">
+                <button type="button" data-slide-dot="0" aria-label="Diapositiva 1: Propuesta de valor" aria-selected="true" class="hero-dot h-2 w-8 rounded-full bg-light-primary transition-all duration-state-change cursor-pointer"></button>
+                <button type="button" data-slide-dot="1" aria-label="Diapositiva 2: Promoción de audio" aria-selected="false" class="hero-dot h-2 w-2 rounded-full bg-light-outline-variant hover:bg-light-outline transition-all duration-state-change cursor-pointer"></button>
+                <button type="button" data-slide-dot="2" aria-label="Diapositiva 3: Lanzamientos 2026" aria-selected="false" class="hero-dot h-2 w-2 rounded-full bg-light-outline-variant hover:bg-light-outline transition-all duration-state-change cursor-pointer"></button>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button id="hero-prev-btn" type="button" aria-label="Diapositiva anterior" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+                </button>
+                <button id="hero-next-btn" type="button" aria-label="Siguiente diapositiva" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE PRODUCTOS -->
+      <section id="productos" class="py-gutter-xl md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <!-- Cabecera de sección -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Catálogo seleccionado</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Dispositivos probados por nuestro equipo técnico en Madrid. Filtra por categoría para encontrar el equipo que mejor encaja con tu flujo de trabajo.
+              </p>
+            </div>
+            <span id="products-count-label" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Mostrando 9 productos</span>
+          </div>
+
+          <!-- Filtros de categoría -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrar productos por categoría">
+            <button data-category="Todos" aria-pressed="true" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change cursor-pointer">Todos</button>
+            <button data-category="Smartphones" aria-pressed="false" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">Smartphones</button>
+            <button data-category="Portátiles" aria-pressed="false" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">Portátiles</button>
+            <button data-category="Auriculares" aria-pressed="false" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">Auriculares</button>
+            <button data-category="Smartwatches" aria-pressed="false" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">Smartwatches</button>
+            <button data-category="Tablets" aria-pressed="false" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">Tablets</button>
+            <button data-category="Accesorios tecnológicos" aria-pressed="false" type="button" class="category-chip inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">Accesorios tecnológicos</button>
+          </div>
+
+          <!-- Grid de Productos (9 productos en 6 categorías) -->
+          <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Producto 1: Smartphone Pro -->
+            <article data-product-id="1" data-category="Smartphones" data-name="Arko Phone 16 Pro" data-price="1099" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOenYAiRWjeRrm2Cdlod14jrFAm3FKy_SeyXJiQApSdsjMlOnDQOHNJDzGRGTZWCnxiWPWAitm9ZAnDVxIWJ-WREBW9geCF74cglEmsBfOqlboe4fLfQNgCIdM0UqHWxXp7eY-X97d4CN5pNR102xnSCJbWPPRbfbMI8DHRL4XZKLxYfFmBvBfY0y2ysTJcfjoF0nKCGyXGs_dRn-umtWhw2F4mQEtzcrUpuPe_zhdTIfNRR7wgbeESKitOe5a" alt="Arko Phone 16 Pro en titanio mate" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md uppercase">Novedad</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Smartphones</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.9 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Phone 16 Pro</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Pantalla OLED 120 Hz de 6,3&#34;, chasis de titanio grado 5 y triple sensor óptico de 48 MP.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">1.099 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="1" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="1" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 2: Smartphone Air -->
+            <article data-product-id="2" data-category="Smartphones" data-name="Arko Phone Air 5G" data-price="649" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNme4tGeIB86tKzecrkbtNw7xoNe61ylQ67iLehyb48gzvPVFXvjqNtkaDtPILBrueYKmZjTX4ahU_e5Ga0yBg1RoOmbJjZ5QH_w9oUGUYeLljZLAvLHV9RzhU9Q6oECMCrVdFu2PjL6dLCw_-MS8x2KptjumlsXb0dhrfK3QiU7Xq6rg0YgTMhDPyAMo4gcgXTj39plrIXoyOp4V-fClWPc2iIftzOUuEBUhYc6bvaQDu1Hh1RuAtY6y_R8Zh" alt="Arko Phone Air 5G en azul pizarra" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md uppercase">Oferta</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Smartphones</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.7 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.7</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Phone Air 5G</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Diseño ultraligero de 7,1 mm, carga rápida 65 W y almacenamiento UFS 4.0 de 256 GB.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">649 €</span>
+                  <span class="font-mono text-body-sm text-light-on-surface-variant line-through tabular-nums">749 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="2" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="2" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 3: Portátil Pro -->
+            <article data-product-id="3" data-category="Portátiles" data-name="ArkoBook Pro 14 M4" data-price="1599" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOizFwkscigSU7mAKBmr0D5oGXXDdslNbK4iBYzYU5pUNgVFsGWXlX0rAznIOjhhFWtFIcQKnysaLpn0uFbh6ONJsgARjkyHRp2v0MgltLDRW5u7bkwV5wyTgVlmyRoGEcNdKAcg_u2JTsCaTkgkvYuMs2cSr-r4REB8HRefpR5DESrv5N01FdwPAv4TTweJRuYdc-8iHOKs2FRrZj-jJN2E7_HmsEwRvFq0rlMXF1OVF-Q4a02VmG7i8" alt="Portátil ArkoBook Pro 14 en aluminio anodizado" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md uppercase">Novedad</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Portátiles</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.9 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">ArkoBook Pro 14 M4</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">24 GB de memoria unificada, SSD NVMe de 1 TB y hasta 18 horas de autonomía silenciosa.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">1.599 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="3" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="3" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 4: Portátil Air -->
+            <article data-product-id="4" data-category="Portátiles" data-name="ArkoBook Air 13" data-price="999" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCeCFyIuatz_k5VYDlPvrDOPIiVtfAMjtSPCFTbbVM7HLEuIkc5D15WJHuYYiFbrD_3ezdTj21dsc-p16Uaf9WRWlW64Kk-0r63o0uFSnFFzhUOgvz9he4sM_rg3zSOnfZRH8ia-4AzvVAdHcO7BGWGeZ_up47zLWgdi4vlsRQuOIinFwuP0koBndgwfAASQ6lFHGD0IQ0jUoJS6XKA07sYHfxRwPx2rJuQJ5YSE5S9pDA5Cx_hchod5bc" alt="Portátil ultraligero ArkoBook Air 13 en grafito" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md uppercase">Oferta</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Portátiles</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.8 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.8</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">ArkoBook Air 13</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">1,12 kg de peso, chasis sin ventiladores, 16 GB RAM y pantalla antirreflejos 2.8K.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">999 €</span>
+                  <span class="font-mono text-body-sm text-light-on-surface-variant line-through tabular-nums">1.149 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="4" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="4" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 5: Auriculares ANC -->
+            <article data-product-id="5" data-category="Auriculares" data-name="Arko Studio ANC Pro" data-price="249" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxWbSQYt0gVMYtaQl1bX67ZO1orsHKdT-XYzDSdpOOmbcT3FN9R9i5N9yuHWA7Q5a6vwGWw7MhWrI0P0pE3RbP8-E_g_QaMjwtK0r6qeh4w7OLi0gOi0mppF55rAMMhhMez29bYDISH-FP-YG9wZ0uvRPhXHrfRz0HAIBEGqdw-BPCh4NIqlMgUDtFMRBcQ2BiaeErCl3efjBObd3b2uJevznzAQJXLNJ18lnyzIfG1reosybrJQxAzGA2y8oY" alt="Auriculares de diadema Arko Studio ANC Pro" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md uppercase">Oferta</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Auriculares</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.8 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.8</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Studio ANC Pro</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Cancelación activa híbrida de 45 dB, audio espacial LDAC y 38 horas de reproducción.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">249 €</span>
+                  <span class="font-mono text-body-sm text-light-on-surface-variant line-through tabular-nums">299 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="5" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="5" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 6: Earbuds -->
+            <article data-product-id="6" data-category="Auriculares" data-name="Arko Pods Acoustic" data-price="139" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXrycWazllJbiqnWv4E7MYTgh1zu_Ar2UdW1zHjbS2U_eRu6fkmDE6vCcUSP913Fx0kF_u1aqgt1YL1sEsbYDeZaiuyKg5pgQcm2q_09AWtAeSGeyiwKtJfG9FddK3aCEUU0f_V_YSnxoTd1alpcKe57PTaKMY6RwgbXqVdUEJmK2dEx2x7PeZIYgUNtCxWLsWs5Ub0grwvTZMcUNa2KY2cYDaLxFLWWAOP7AKvOZKPembtiEI0UziTVLB" alt="Auriculares intraurales Arko Pods Acoustic con estuche" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Auriculares</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.6 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.6</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Pods Acoustic</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Drivers dinámicos de 11 mm, resistencia IPX5 y estuche compacto con carga inalámbrica Qi.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">139 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="6" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="6" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 7: Smartwatch -->
+            <article data-product-id="7" data-category="Smartwatches" data-name="Arko Watch Titan S3" data-price="329" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsfRuxTXtjAXXNrZanzGRj6-EbWNYfRDzvNvfCiCaN9tuNs1D6F8xqXRsIl9ItAszWD5HJfWh4uTwW3SC_nk95g1eqQHEF6_-38FYhf_6JrlbCv3JIyc-q2imHy16xSHj7qvCPANHCbZmSmv6TbMhc2rQetR0yRl7rmcb2MD6s-OzhLVbgOMGfh_kT8ayTpYPPsrKCXof3khYpV5NENl3bj6xw8YaD-cwnDeRhUIkRM-xRDYJ3Z81Morb0sUqNkO0" alt="Reloj inteligente Arko Watch Titan S3 en titanio cepillado" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md uppercase">Novedad</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Smartwatches</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.8 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.8</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Watch Titan S3</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Cristal de zafiro, GPS de doble banda, pagos NFC y hasta 7 días de autonomía real.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">329 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="7" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="7" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 8: Tablet -->
+            <article data-product-id="8" data-category="Tablets" data-name="Arko Tab Studio 11" data-price="579" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrANtA93lM4mxIkhcw1Dx05OjS9mcLeKQ6KsFttol3UNI6acPaMa5ZHBASKzeCBjKNTcjk9ah9c4I3DoWwFwVYjcfxGZNipj_Yy-csp6MVXV7Xw1s0CHgBl8uI8KIHPg-lncOd_611tPjmfQ3kKtyUy5nIf8d9o-LdmiGa8SC-gWIBsqud5i3yaG51-ktY5jCo08P3Y9IzWpeQg1fS4WRYmI5-dx3be039u-YApcppKoaNR62mlI7McElDmXUQ" alt="Tablet Arko Tab Studio 11 con lápiz magnético" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Tablets</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.7 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.7</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Tab Studio 11</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Panel OLED calibrado sRGB 100%, lápiz magnético de baja latencia y 4 altavoces.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">579 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="8" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="8" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Producto 9: Accesorio tecnológico -->
+            <article data-product-id="9" data-category="Accesorios tecnológicos" data-name="Arko Dock Thunderbolt 4" data-price="119" class="product-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full transition-shadow duration-state-change hover:shadow-md">
+              <div>
+                <div class="relative h-56 bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCn7bq5mSlzM3kmo0aWBL2ZNCL6L71Pz-jLqgpv-avNGlAsZHXGfCKSOBcvcEA7j75U6kk2ZLZoxOZSqndIfeJKsOf84EQQ0bv-dOK4DA9OZbhrbD7wR_2KQuAUeQNPOZq4MB6h4JQo_oCjHN_hzL7Q0UNgUDeC7Znba_TtF74hw_0GPjolD0cFWSg8_yKdgvey2GZlP7W168BhA3ln4oKai0llynH9PdKkK1fSyrFH4wwtNwq0jzsi" alt="Hub de escritorio Arko Dock Thunderbolt 4 en aluminio" class="w-full h-full object-cover">
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md uppercase">Oferta</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-light-secondary uppercase">Accesorios tecnológicos</span>
+                    <div class="inline-flex items-center gap-1" aria-label="Valoración 4.9 de 5">
+                      <span class="material-symbols-outlined text-[16px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9</span>
+                    </div>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface">Arko Dock Thunderbolt 4</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">11 puertos de alta velocidad, soporte dual 4K 60 Hz y suministro eléctrico de 96 W.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums">119 €</span>
+                  <span class="font-mono text-body-sm text-light-on-surface-variant line-through tabular-nums">149 €</span>
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-add-cart="9" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Añadir</span>
+                  </button>
+                  <button type="button" data-quick-view="9" class="quick-view-btn inline-flex items-center justify-center px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span>Detalles</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Estado vacío al buscar -->
+          <div id="products-empty-state" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[36px] text-light-on-surface-variant" aria-hidden="true">search_off</span>
+            <p class="font-title text-title-lg text-light-on-surface">No encontramos dispositivos con ese criterio</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Prueba con otra categoría o limpia el filtro de búsqueda.</p>
+            <button id="reset-filters-btn" type="button" class="mt-gutter-xs px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">Ver todo el catálogo</button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN SOBRE NOSOTROS -->
+      <section id="sobre-nosotros" class="bg-light-surface-container-low border-y border-light-outline-variant py-gutter-xl md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase">Sobre Arko · Madrid</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Menos ruido, mejor ingeniería en cada dispositivo
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+                Arko nació en Madrid en 2021 con una idea clara: ofrecer un catálogo curado de electrónica de consumo sin relleno ni especificaciones infladas. Cada portátil, auricular o teléfono que vendemos ha sido evaluado en nuestro laboratorio de pruebas térmicas y acústicas.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+                Nuestra misión es acercar hardware fiable, reparable y duradero a profesionales, estudiantes y creadores en toda España, con asesoramiento técnico honesto antes y después de la compra.
+              </p>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzuyn5_GtYBoR0bsIdBNUxWufYClafoKdg66QSX35FDD4zJ_fUDLNWUl8R7R0cTF064oHjHm2TMY9nsVqiaytan2PWHOtcWuVggdnXKkD8E7XjQVC1TREvla-yzW8kiDgBI1oQwvPQcbvi36CZ14x4RajpQcFxSFq7jdbm_TeZ4qnqFRsaAW7STW4_Hp1-rxbr37_FY9SqwXtXtewaFXtfBCUTYKPDcTxAegiA9VxnMCztYATdJwp04Z4NEI4w" alt="Laboratorio de pruebas e innovación tecnológica de Arko en Madrid" class="w-full h-72 md:h-96 object-cover">
+              </div>
+            </div>
+          </div>
+
+          <!-- Tres bloques de ventajas competitivas -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">verified</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Productos seleccionados por su calidad</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Auditamos materiales, autonomía real y soporte de actualizaciones antes de incorporar cualquier referencia al catálogo.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">support_agent</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Atención al cliente especializada</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Hablas directamente con especialistas de producto en España, sin guiones automáticos ni esperas interminables.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">bolt</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Innovación y tecnología al alcance de todos</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Precios transparentes, financiación sin intereses en 3 plazos y entregas en 24/48 horas en toda la península.
+              </p>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN FAQ — PREGUNTAS FRECUENTES -->
+      <section id="faq" class="py-gutter-xl md:py-section">
+        <div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs text-center items-center">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Preguntas frecuentes</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-xl text-pretty">
+              Resolvemos las dudas habituales sobre envíos, pagos, devoluciones y garantía oficial en España.
+            </p>
+          </div>
+
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+
+            <details name="faq-group" open class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">¿Qué métodos de pago aceptáis?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant accordion-chevron transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Aceptamos tarjetas Visa, Mastercard y American Express, Bizum, Apple Pay, Google Pay, transferencia bancaria inmediata y pago aplazado en 3 cuotas al 0 % TAE.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">¿Cuánto tarda en llegar mi pedido?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant accordion-chevron transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Todos los pedidos confirmados antes de las 17:00 h salen el mismo día desde nuestro almacén en Madrid y se entregan en 24 a 48 horas laborables en península.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">¿Realizáis envíos a toda España?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant accordion-chevron transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Sí. Realizamos envíos a Península, Baleares, Canarias, Ceuta y Melilla. El envío estándar es gratuito en pedidos superiores a 99 € en península.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">¿Puedo devolver un producto?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant accordion-chevron transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Dispones de 30 días naturales desde la recepción para devolver cualquier producto en su estado y embalaje original, con recogida a domicilio sin coste adicional.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">¿Qué garantía tienen los productos?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant accordion-chevron transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Todos los dispositivos cuentan con 3 años de garantía oficial en España conforme a la normativa vigente, con tramitación directa a través de nuestro servicio técnico.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">¿Cómo puedo contactar con atención al cliente?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant accordion-chevron transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Puedes escribirnos a hola@arko.es o llamarnos al +34 910 482 190 de lunes a viernes de 9:00 a 20:00 h. Respondemos en menos de 2 horas laborables.
+                </p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline">
+
+          <!-- Marca y descripción -->
+          <div class="flex flex-col gap-gutter-md">
+            <a href="#inicio" class="inline-flex items-center gap-gutter-sm w-fit">
+              <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="1" y="1" width="34" height="34" rx="6" fill="#0B4F6C" stroke="#97CDEF" stroke-width="1.5"></rect>
+                <path d="M10 26L17.5 10L25 26" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M13 21H22" stroke="#97CDEF" stroke-width="2" stroke-linecap="round"></path>
+                <circle cx="25.5" cy="11.5" r="2.5" fill="#316BF3" stroke="#FFFFFF" stroke-width="1.2"></circle>
+              </svg>
+              <span class="font-headline text-headline-sm text-light-inverse-on-surface">ARKO</span>
+            </a>
+            <p class="font-body text-body-sm text-light-inverse-on-surface opacity-85 max-w-xs">
+              Tienda especializada en electrónica de consumo y hardware curado en España. Calidad verificada y soporte técnico cercano.
+            </p>
+          </div>
+
+          <!-- Enlaces de navegación -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-inverse-on-surface">Navegación</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm">
+              <li><a href="#inicio" class="text-light-inverse-on-surface opacity-85 hover:opacity-100 hover:underline">Inicio</a></li>
+              <li><a href="#productos" class="text-light-inverse-on-surface opacity-85 hover:opacity-100 hover:underline">Productos</a></li>
+              <li><a href="#sobre-nosotros" class="text-light-inverse-on-surface opacity-85 hover:opacity-100 hover:underline">Sobre nosotros</a></li>
+              <li><a href="#faq" class="text-light-inverse-on-surface opacity-85 hover:opacity-100 hover:underline">Preguntas frecuentes</a></li>
+            </ul>
+          </div>
+
+          <!-- Información de contacto -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-inverse-on-surface">Contacto</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-inverse-on-surface opacity-85">
+              <li>hola@arko.es</li>
+              <li class="tabular-nums">+34 910 482 190</li>
+              <li>Calle de Velázquez 84, 28006 Madrid</li>
+              <li>Lun–Vie · 09:00 a 20:00 h</li>
+            </ul>
+          </div>
+
+          <!-- Redes sociales -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-inverse-on-surface">Comunidad</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#inicio" aria-label="Instagram de Arko" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline text-light-inverse-on-surface hover:border-light-inverse-primary transition-colors duration-state-change">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#inicio" aria-label="X de Arko" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline text-light-inverse-on-surface hover:border-light-inverse-primary transition-colors duration-state-change">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
+              </a>
+              <a href="#inicio" aria-label="LinkedIn de Arko" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline text-light-inverse-on-surface hover:border-light-inverse-primary transition-colors duration-state-change">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="#inicio" aria-label="YouTube de Arko" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline text-light-inverse-on-surface hover:border-light-inverse-primary transition-colors duration-state-change">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Legales y Copyright -->
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-sm text-light-inverse-on-surface opacity-85">
+          <p>© 2026 Arko Tecnología S.L. Todos los derechos reservados.</p>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#faq" class="hover:underline">Política de privacidad</a>
+            <a href="#faq" class="hover:underline">Política de cookies</a>
+            <a href="#faq" class="hover:underline">Términos y condiciones</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- MODAL DETALLE DE PRODUCTO -->
+  <div id="product-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-lg w-full overflow-hidden shadow-xl">
+      <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+        <span id="modal-product-category" class="font-label text-label-md text-light-secondary uppercase">Categoría</span>
+        <button id="modal-close-btn" type="button" aria-label="Cerrar ficha de producto" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <img id="modal-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBOenYAiRWjeRrm2Cdlod14jrFAm3FKy_SeyXJiQApSdsjMlOnDQOHNJDzGRGTZWCnxiWPWAitm9ZAnDVxIWJ-WREBW9geCF74cglEmsBfOqlboe4fLfQNgCIdM0UqHWxXp7eY-X97d4CN5pNR102xnSCJbWPPRbfbMI8DHRL4XZKLxYfFmBvBfY0y2ysTJcfjoF0nKCGyXGs_dRn-umtWhw2F4mQEtzcrUpuPe_zhdTIfNRR7wgbeESKitOe5a" alt class="w-full h-56 object-cover rounded-md border border-light-outline-variant">
+        <div class="flex items-baseline justify-between gap-gutter-md">
+          <h3 id="modal-product-title" class="font-headline text-headline-md text-light-on-surface">Producto</h3>
+          <span id="modal-product-price" class="font-mono text-headline-sm text-light-on-surface tabular-nums">0 €</span>
+        </div>
+        <p id="modal-product-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+        <ul id="modal-product-specs" class="flex flex-col gap-1 font-mono text-mono-sm text-light-on-surface-variant bg-light-surface-container-low p-gutter-md rounded-sm border border-light-outline-variant"></ul>
+        <button id="modal-add-cart-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+          <span>Añadir al carrito</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DRAWER CARRITO DE COMPRA -->
+  <div id="cart-drawer" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex justify-end" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+    <div class="bg-light-surface-container-lowest w-full max-w-md h-full flex flex-col justify-between border-l border-light-outline-variant shadow-xl">
+      <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+        <h2 id="cart-drawer-title" class="font-headline text-headline-sm text-light-on-surface">Tu carrito</h2>
+        <button id="cart-close-btn" type="button" aria-label="Cerrar carrito" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md">
+        <p id="cart-empty-msg" class="font-body text-body-md text-light-on-surface-variant text-center py-gutter-xl">Tu carrito está vacío. Añade algún dispositivo del catálogo.</p>
+      </div>
+      <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-light-on-surface">Subtotal</span>
+          <span id="cart-subtotal" class="font-mono text-headline-sm text-light-on-surface tabular-nums">0 €</span>
+        </div>
+        <button id="cart-checkout-btn" type="button" class="w-full py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change cursor-pointer">
+          Tramitar pedido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE CONFIRMACIÓN -->
+  <div id="cart-toast" hidden class="fixed bottom-6 right-6 z-50 px-gutter-lg py-gutter-sm rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="cart-toast-text">Producto añadido al carrito</span>
+  </div>
+
+  <script data-stitch-original-script="07e9a6985ad789de===../../images/prod_smartphone_pro.jpg|||5eeefb588207f311===../../images/prod_smartphone_air.jpg|||7e475bfb5c9f7332===../../images/prod_laptop_pro.jpg|||1ba6aa9c236a8ca4===../../images/prod_laptop_air.jpg|||f253787ad557a5d3===../../images/prod_headphones_anc.jpg|||e85acef36ac55d52===../../images/prod_earbuds_pro.jpg|||9915b436158135a6===../../images/prod_smartwatch_titan.jpg|||e24827a6fa91dbed===../../images/prod_tablet_studio.jpg|||2d299159c168e54e===../../images/prod_dock_usb.jpg">
+    (function () {
+      const PRODUCTS = {
+        "1": {
+          id: "1",
+          name: "Arko Phone 16 Pro",
+          category: "Smartphones",
+          price: 1099,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBOenYAiRWjeRrm2Cdlod14jrFAm3FKy_SeyXJiQApSdsjMlOnDQOHNJDzGRGTZWCnxiWPWAitm9ZAnDVxIWJ-WREBW9geCF74cglEmsBfOqlboe4fLfQNgCIdM0UqHWxXp7eY-X97d4CN5pNR102xnSCJbWPPRbfbMI8DHRL4XZKLxYfFmBvBfY0y2ysTJcfjoF0nKCGyXGs_dRn-umtWhw2F4mQEtzcrUpuPe_zhdTIfNRR7wgbeESKitOe5a",
+          desc: "Nuestro buque insignia en titanio grado 5. Diseñado para fotografía computacional y rendimiento sostenido.",
+          specs: ["Pantalla: OLED LTPO 6,3\" 120 Hz", "Procesador: Arko Silicon A16", "Almacenamiento: 256 GB NVMe", "Garantía: 3 años oficial España"]
+        },
+        "2": {
+          id: "2",
+          name: "Arko Phone Air 5G",
+          category: "Smartphones",
+          price: 649,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBNme4tGeIB86tKzecrkbtNw7xoNe61ylQ67iLehyb48gzvPVFXvjqNtkaDtPILBrueYKmZjTX4ahU_e5Ga0yBg1RoOmbJjZ5QH_w9oUGUYeLljZLAvLHV9RzhU9Q6oECMCrVdFu2PjL6dLCw_-MS8x2KptjumlsXb0dhrfK3QiU7Xq6rg0YgTMhDPyAMo4gcgXTj39plrIXoyOp4V-fClWPc2iIftzOUuEBUhYc6bvaQDu1Hh1RuAtY6y_R8Zh",
+          desc: "Ligereza extrema de 7,1 mm con conectividad 5G global y batería de alta densidad para toda la jornada.",
+          specs: ["Pantalla: AMOLED 6,1\" 120 Hz", "Carga rápida: 65 W USB-C", "Almacenamiento: 256 GB UFS 4.0", "Peso: 158 g"]
+        },
+        "3": {
+          id: "3",
+          name: "ArkoBook Pro 14 M4",
+          category: "Portátiles",
+          price: 1599,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBOizFwkscigSU7mAKBmr0D5oGXXDdslNbK4iBYzYU5pUNgVFsGWXlX0rAznIOjhhFWtFIcQKnysaLpn0uFbh6ONJsgARjkyHRp2v0MgltLDRW5u7bkwV5wyTgVlmyRoGEcNdKAcg_u2JTsCaTkgkvYuMs2cSr-r4REB8HRefpR5DESrv5N01FdwPAv4TTweJRuYdc-8iHOKs2FRrZj-jJN2E7_HmsEwRvFq0rlMXF1OVF-Q4a02VmG7i8",
+          desc: "Estación de trabajo portátil con chasis mecanizado CNC y calibración de color de fábrica.",
+          specs: ["Memoria: 24 GB unificada", "SSD: 1 TB PCIe Gen4", "Autonomía: Hasta 18 horas", "Puertos: 3x Thunderbolt 4, HDMI 2.1"]
+        },
+        "4": {
+          id: "4",
+          name: "ArkoBook Air 13",
+          category: "Portátiles",
+          price: 999,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrCeCFyIuatz_k5VYDlPvrDOPIiVtfAMjtSPCFTbbVM7HLEuIkc5D15WJHuYYiFbrD_3ezdTj21dsc-p16Uaf9WRWlW64Kk-0r63o0uFSnFFzhUOgvz9he4sM_rg3zSOnfZRH8ia-4AzvVAdHcO7BGWGeZ_up47zLWgdi4vlsRQuOIinFwuP0koBndgwfAASQ6lFHGD0IQ0jUoJS6XKA07sYHfxRwPx2rJuQJ5YSE5S9pDA5Cx_hchod5bc",
+          desc: "Portabilidad absoluta sin ventiladores. Silencioso, resistente y listo para trabajar en cualquier lugar.",
+          specs: ["Peso: 1,12 kg", "Memoria: 16 GB LPDDR5X", "Pantalla: 13,6\" 2.8K antirreflejos", "Teclado: Español retroiluminado"]
+        },
+        "5": {
+          id: "5",
+          name: "Arko Studio ANC Pro",
+          category: "Auriculares",
+          price: 249,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrCxWbSQYt0gVMYtaQl1bX67ZO1orsHKdT-XYzDSdpOOmbcT3FN9R9i5N9yuHWA7Q5a6vwGWw7MhWrI0P0pE3RbP8-E_g_QaMjwtK0r6qeh4w7OLi0gOi0mppF55rAMMhhMez29bYDISH-FP-YG9wZ0uvRPhXHrfRz0HAIBEGqdw-BPCh4NIqlMgUDtFMRBcQ2BiaeErCl3efjBObd3b2uJevznzAQJXLNJ18lnyzIfG1reosybrJQxAzGA2y8oY",
+          desc: "Auriculares circunmaurales con cancelación de ruido adaptativa y almohadillas de espuma viscoelástica.",
+          specs: ["Cancelación: Híbrida 45 dB", "Códecs: LDAC, AAC, SBC", "Batería: 38 h con ANC activo", "Conexión: Multipunto + USB-C audio"]
+        },
+        "6": {
+          id: "6",
+          name: "Arko Pods Acoustic",
+          category: "Auriculares",
+          price: 139,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrAXrycWazllJbiqnWv4E7MYTgh1zu_Ar2UdW1zHjbS2U_eRu6fkmDE6vCcUSP913Fx0kF_u1aqgt1YL1sEsbYDeZaiuyKg5pgQcm2q_09AWtAeSGeyiwKtJfG9FddK3aCEUU0f_V_YSnxoTd1alpcKe57PTaKMY6RwgbXqVdUEJmK2dEx2x7PeZIYgUNtCxWLsWs5Ub0grwvTZMcUNa2KY2cYDaLxFLWWAOP7AKvOZKPembtiEI0UziTVLB",
+          desc: "Sonido nítido en formato de bolsillo con 3 micrófonos por auricular para llamadas claras en exteriores.",
+          specs: ["Drivers: 11 mm dinámicos", "Protección: IPX5 agua y sudor", "Autonomía: 7 h + 24 h estuche", "Carga: USB-C y Qi inalámbrica"]
+        },
+        "7": {
+          id: "7",
+          name: "Arko Watch Titan S3",
+          category: "Smartwatches",
+          price: 329,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBsfRuxTXtjAXXNrZanzGRj6-EbWNYfRDzvNvfCiCaN9tuNs1D6F8xqXRsIl9ItAszWD5HJfWh4uTwW3SC_nk95g1eqQHEF6_-38FYhf_6JrlbCv3JIyc-q2imHy16xSHj7qvCPANHCbZmSmv6TbMhc2rQetR0yRl7rmcb2MD6s-OzhLVbgOMGfh_kT8ayTpYPPsrKCXof3khYpV5NENl3bj6xw8YaD-cwnDeRhUIkRM-xRDYJ3Z81Morb0sUqNkO0",
+          desc: "Reloj deportivo y urbano con cristal de zafiro, métricas avanzadas de recuperación y pagos NFC.",
+          specs: ["Caja: 45 mm titanio cepillado", "Cristal: Zafiro antirayaduras", "GPS: Doble frecuencia L1+L5", "Sumergible: 5 ATM / 50 m"]
+        },
+        "8": {
+          id: "8",
+          name: "Arko Tab Studio 11",
+          category: "Tablets",
+          price: 579,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrANtA93lM4mxIkhcw1Dx05OjS9mcLeKQ6KsFttol3UNI6acPaMa5ZHBASKzeCBjKNTcjk9ah9c4I3DoWwFwVYjcfxGZNipj_Yy-csp6MVXV7Xw1s0CHgBl8uI8KIHPg-lncOd_611tPjmfQ3kKtyUy5nIf8d9o-LdmiGa8SC-gWIBsqud5i3yaG51-ktY5jCo08P3Y9IzWpeQg1fS4WRYmI5-dx3be039u-YApcppKoaNR62mlI7McElDmXUQ",
+          desc: "Lienzo digital de precisión con pantalla OLED de 120 Hz y soporte magnético para lápiz incluido.",
+          specs: ["Pantalla: 11\" OLED 120 Hz", "Color: 100 % DCI-P3 / sRGB", "Audio: 4 altavoces estéreo", "Incluye: Lápiz magnético Arko Pen"]
+        },
+        "9": {
+          id: "9",
+          name: "Arko Dock Thunderbolt 4",
+          category: "Accesorios tecnológicos",
+          price: 119,
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrCn7bq5mSlzM3kmo0aWBL2ZNCL6L71Pz-jLqgpv-avNGlAsZHXGfCKSOBcvcEA7j75U6kk2ZLZoxOZSqndIfeJKsOf84EQQ0bv-dOK4DA9OZbhrbD7wR_2KQuAUeQNPOZq4MB6h4JQo_oCjHN_hzL7Q0UNgUDeC7Znba_TtF74hw_0GPjolD0cFWSg8_yKdgvey2GZlP7W168BhA3ln4oKai0llynH9PdKkK1fSyrFH4wwtNwq0jzsi",
+          desc: "Centraliza tu escritorio con un único cable: carga tu portátil a 96 W y conecta dos monitores 4K.",
+          specs: ["Puertos: 11 en 1 (TB4, Ethernet 2.5G, SD)", "Vídeo: Dual 4K @ 60 Hz", "Alimentación: 96 W Power Delivery", "Cuerpo: Aluminio disipador"]
+        }
+      };
+
+      // Hero Slider
+      const slides = Array.from(document.querySelectorAll('.hero-slide'));
+      const dots = Array.from(document.querySelectorAll('.hero-dot'));
+      let currentSlide = 0;
+
+      function goToSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          slide.hidden = i !== currentSlide;
+        });
+        dots.forEach((dot, i) => {
+          const active = i === currentSlide;
+          dot.setAttribute('aria-selected', String(active));
+          dot.classList.toggle('w-8', active);
+          dot.classList.toggle('w-2', !active);
+          dot.classList.toggle('bg-light-primary', active);
+          dot.classList.toggle('bg-light-outline-variant', !active);
+        });
+      }
+
+      document.getElementById('hero-prev-btn').addEventListener('click', () => goToSlide(currentSlide - 1));
+      document.getElementById('hero-next-btn').addEventListener('click', () => goToSlide(currentSlide + 1));
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => goToSlide(Number(dot.dataset.slideDot)));
+      });
+
+      // Mobile Menu
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileNavDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileNavDrawer.hidden;
+        mobileNavDrawer.hidden = !isHidden;
+        mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+        mobileMenuIcon.textContent = isHidden ? 'close' : 'menu';
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileNavDrawer.hidden = true;
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          mobileMenuIcon.textContent = 'menu';
+        });
+      });
+
+      // Search Bar
+      const searchToggleBtn = document.getElementById('search-toggle-btn');
+      const headerSearchBar = document.getElementById('header-search-bar');
+      const productSearchInput = document.getElementById('product-search-input');
+      const searchClearBtn = document.getElementById('search-clear-btn');
+
+      searchToggleBtn.addEventListener('click', () => {
+        const isHidden = headerSearchBar.hidden;
+        headerSearchBar.hidden = !isHidden;
+        searchToggleBtn.setAttribute('aria-expanded', String(isHidden));
+        if (isHidden) productSearchInput.focus();
+      });
+
+      // Category & Search Filtering
+      let activeCategory = 'Todos';
+      let searchQuery = '';
+      const categoryChips = Array.from(document.querySelectorAll('.category-chip'));
+      const productCards = Array.from(document.querySelectorAll('.product-card'));
+      const countLabel = document.getElementById('products-count-label');
+      const emptyState = document.getElementById('products-empty-state');
+
+      function applyFilters() {
+        let visibleCount = 0;
+        const q = searchQuery.trim().toLowerCase();
+        productCards.forEach(card => {
+          const catMatch = activeCategory === 'Todos' || card.dataset.category === activeCategory;
+          const textMatch = !q || card.dataset.name.toLowerCase().includes(q) || card.dataset.category.toLowerCase().includes(q);
+          const show = catMatch && textMatch;
+          card.hidden = !show;
+          if (show) visibleCount++;
+        });
+        countLabel.textContent = `Mostrando ${visibleCount} ${visibleCount === 1 ? 'producto' : 'productos'}`;
+        emptyState.hidden = visibleCount > 0;
+      }
+
+      function setCategory(cat) {
+        activeCategory = cat;
+        categoryChips.forEach(chip => {
+          const isSelected = chip.dataset.category === cat;
+          chip.setAttribute('aria-pressed', String(isSelected));
+          chip.classList.toggle('bg-light-primary', isSelected);
+          chip.classList.toggle('text-light-on-primary', isSelected);
+          chip.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+          chip.classList.toggle('text-light-on-surface-variant', !isSelected);
+          chip.classList.toggle('border', !isSelected);
+          chip.classList.toggle('border-light-outline-variant', !isSelected);
+        });
+        applyFilters();
+      }
+
+      categoryChips.forEach(chip => {
+        chip.addEventListener('click', () => setCategory(chip.dataset.category));
+      });
+
+      document.querySelectorAll('.hero-filter-cta').forEach(cta => {
+        cta.addEventListener('click', () => {
+          if (cta.dataset.filterTarget) setCategory(cta.dataset.filterTarget);
+        });
+      });
+
+      productSearchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        applyFilters();
+        if (searchQuery.trim().length > 0) {
+          document.getElementById('productos').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+
+      searchClearBtn.addEventListener('click', () => {
+        productSearchInput.value = '';
+        searchQuery = '';
+        applyFilters();
+      });
+
+      document.getElementById('reset-filters-btn').addEventListener('click', () => {
+        productSearchInput.value = '';
+        searchQuery = '';
+        setCategory('Todos');
+      });
+
+      // Cart State & Drawer
+      const cart = {};
+      const cartBadge = document.getElementById('cart-count-badge');
+      const cartDrawer = document.getElementById('cart-drawer');
+      const cartItemsContainer = document.getElementById('cart-items-container');
+      const cartEmptyMsg = document.getElementById('cart-empty-msg');
+      const cartSubtotal = document.getElementById('cart-subtotal');
+      const cartToast = document.getElementById('cart-toast');
+      const cartToastText = document.getElementById('cart-toast-text');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        cartToastText.textContent = msg;
+        cartToast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { cartToast.hidden = true; }, 2200);
+      }
+
+      function renderCart() {
+        const items = Object.values(cart);
+        const totalQty = items.reduce((sum, item) => sum + item.qty, 0);
+        const totalPrice = items.reduce((sum, item) => sum + item.qty * item.price, 0);
+        cartBadge.textContent = String(totalQty);
+        cartSubtotal.textContent = `${totalPrice.toLocaleString('es-ES')} €`;
+
+        Array.from(cartItemsContainer.querySelectorAll('.cart-item-row')).forEach(el => el.remove());
+        cartEmptyMsg.hidden = items.length > 0;
+
+        items.forEach(item => {
+          const row = document.createElement('div');
+          row.className = 'cart-item-row flex items-center justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest';
+          row.innerHTML = `
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <img src="${item.img}" alt="${item.name}" class="w-14 h-14 object-cover rounded-sm border border-light-outline-variant shrink-0">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface truncate">${item.name}</p>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${item.price.toLocaleString('es-ES')} €</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button type="button" data-cart-dec="${item.id}" aria-label="Reducir cantidad" class="w-7 h-7 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">-</button>
+              <span class="font-mono text-mono-sm w-5 text-center tabular-nums">${item.qty}</span>
+              <button type="button" data-cart-inc="${item.id}" aria-label="Aumentar cantidad" class="w-7 h-7 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">+</button>
+            </div>
+          `;
+          cartItemsContainer.appendChild(row);
+        });
+      }
+
+      function addToCart(id) {
+        const prod = PRODUCTS[id];
+        if (!prod) return;
+        if (!cart[id]) cart[id] = { ...prod, qty: 0 };
+        cart[id].qty += 1;
+        renderCart();
+        showToast(`${prod.name} añadido al carrito`);
+      }
+
+      document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+        btn.addEventListener('click', () => addToCart(btn.dataset.addCart));
+      });
+
+      cartItemsContainer.addEventListener('click', (e) => {
+        const inc = e.target.closest('[data-cart-inc]');
+        const dec = e.target.closest('[data-cart-dec]');
+        if (inc) {
+          const id = inc.dataset.cartInc;
+          if (cart[id]) { cart[id].qty += 1; renderCart(); }
+        } else if (dec) {
+          const id = dec.dataset.cartDec;
+          if (cart[id]) {
+            cart[id].qty -= 1;
+            if (cart[id].qty <= 0) delete cart[id];
+            renderCart();
+          }
+        }
+      });
+
+      document.getElementById('cart-open-btn').addEventListener('click', () => { cartDrawer.hidden = false; });
+      document.getElementById('cart-close-btn').addEventListener('click', () => { cartDrawer.hidden = true; });
+      cartDrawer.addEventListener('click', (e) => { if (e.target === cartDrawer) cartDrawer.hidden = true; });
+      document.getElementById('cart-checkout-btn').addEventListener('click', () => {
+        if (Object.keys(cart).length === 0) {
+          showToast('Añade al menos un producto primero');
+        } else {
+          showToast('Pedido simulado confirmado');
+          cartDrawer.hidden = true;
+        }
+      });
+
+      // Product Quick View Modal
+      const productModal = document.getElementById('product-modal');
+      let modalProductId = null;
+
+      document.querySelectorAll('.quick-view-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const prod = PRODUCTS[btn.dataset.quickView];
+          if (!prod) return;
+          modalProductId = prod.id;
+          document.getElementById('modal-product-category').textContent = prod.category;
+          document.getElementById('modal-product-title').textContent = prod.name;
+          document.getElementById('modal-product-price').textContent = `${prod.price.toLocaleString('es-ES')} €`;
+          document.getElementById('modal-product-img').src = prod.img;
+          document.getElementById('modal-product-img').alt = prod.name;
+          document.getElementById('modal-product-desc').textContent = prod.desc;
+          const specsList = document.getElementById('modal-product-specs');
+          specsList.innerHTML = prod.specs.map(s => `<li>• ${s}</li>`).join('');
+          productModal.hidden = false;
+        });
+      });
+
+      document.getElementById('modal-close-btn').addEventListener('click', () => { productModal.hidden = true; });
+      productModal.addEventListener('click', (e) => { if (e.target === productModal) productModal.hidden = true; });
+      document.getElementById('modal-add-cart-btn').addEventListener('click', () => {
+        if (modalProductId) addToCart(modalProductId);
+        productModal.hidden = true;
+      });
+    })();
+  </script>
+
+
+
+</body></html>
