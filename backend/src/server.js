@@ -20,6 +20,22 @@ app.use(cors({
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
 }))
 app.use(express.json())
+
+let databasePromise
+
+async function ensureDatabase(request, response, next) {
+  try {
+    if (!databasePromise) {
+      databasePromise = connectDatabase()
+    }
+    await databasePromise
+    next()
+  } catch (error) {
+    next(error)
+  }
+}
+
+app.use('/api', ensureDatabase)
 app.use('/api', healthRouter)
 app.use('/api/products', productRouter)
 app.use(errorHandler)
@@ -47,4 +63,8 @@ async function stopServer() {
 process.on('SIGINT', stopServer)
 process.on('SIGTERM', stopServer)
 
-startServer()
+if (require.main === module) {
+  startServer()
+}
+
+module.exports = app

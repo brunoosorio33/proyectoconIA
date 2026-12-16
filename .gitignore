@@ -20,6 +20,8 @@ coverage/
 .DS_Store
 Thumbs.db
 
-# Editores
+# Editores y despliegue local
 .vscode/
 .idea/
+.vercel/
+.vercel

@@ -136,14 +136,14 @@ Estados:
 - [x] Realizar commits durante el desarrollo.
 - [x] Subir el código a GitHub.
 - [x] Preparar el despliegue del backend.
-- [ ] Configurar las variables de entorno de producción.
-- [ ] Desplegar el backend.
-- [ ] Comprobar la conexión con MongoDB en producción.
+- [x] Configurar las variables de entorno de producción.
+- [x] Desplegar el backend en Vercel.
+- [x] Comprobar la conexión con MongoDB en producción.
 - [x] Preparar el despliegue del frontend.
-- [ ] Configurar la URL de producción de la API.
-- [ ] Desplegar el frontend.
-- [ ] Comprobar la comunicación entre ambos servicios.
-- [ ] Verificar la aplicación publicada.
+- [x] Configurar la URL de producción de la API.
+- [x] Desplegar el frontend.
+- [x] Comprobar la comunicación entre ambos servicios.
+- [x] Verificar la aplicación publicada.
 
 ## FASE 10 — Documentación y entrega final
 

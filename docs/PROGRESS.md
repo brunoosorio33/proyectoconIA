@@ -101,13 +101,17 @@ Estado: iniciada, pendiente de publicación externa.
 Preparación verificada:
 
 - El repositorio local está conectado a `origin` en GitHub.
-- Se preparó `render.yaml` para desplegar el backend en Render.
-- Se preparó `vercel.json` para desplegar el frontend como SPA en Vercel.
+- Se preparó `vercel.json` para desplegar frontend y backend desde el mismo proyecto Vercel.
 - Express permite configurar los dominios frontend mediante `FRONTEND_URL`.
 - Frontend y backend pasan build o comprobación de sintaxis.
-- El despliegue real, las URLs públicas y las variables secretas requieren acceso externo al proveedor.
+- El despliegue real, las URLs públicas y las variables secretas requieren acceso externo al proveedor Vercel.
 - GitHub quedó actualizado con el commit `afcc1bf` mediante transporte SSH.
-- Vercel CLI y Render CLI no están instalados o autenticados en esta sesión.
+- Vercel CLI está autenticado para el despliegue.
+- Aplicación publicada en `https://arko-store.vercel.app`.
+- `/api/health` respondió `TiendaArko`.
+- `/api/products` respondió los 9 productos desde MongoDB Atlas.
+- `/` y `/products` respondieron 200.
+- Browser verificó 9 tarjetas, imagen hero completa y scroll inicial 0.
 
 ## Fase 11 — Catálogo tecnológico inicial y landing limpia
 

@@ -5,8 +5,8 @@ Este documento registra mejoras implementadas fuera de las tareas principales de
 ## Diseño y experiencia visual
 
 - Se añadió un diseño industrial minimalista basado en `design/DESIGN.md`.
-- Se preparó `render.yaml` para el despliegue del backend.
-- Se preparó `vercel.json` para el despliegue SPA del frontend.
+- Se preparó `vercel.json` para el despliegue fullstack del frontend y backend.
+- ARKO Store está publicada en `https://arko-store.vercel.app`.
 - CORS acepta dominios frontend mediante `FRONTEND_URL`.
 - Se incorporó una paleta azul marino, cobalto y superficies blancas.
 - Se añadieron tipografías visuales compatibles con la identidad ARKO.
