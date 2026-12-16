@@ -120,6 +120,20 @@ node tests/api-phase8.test.mjs
 | PUT | `/api/products/:id` | Actualizar producto |
 | DELETE | `/api/products/:id` | Eliminar producto |
 
+## Uso de IA en el proyecto
+
+GitHub Copilot se utilizó como asistente para generar y revisar código, explicar errores, organizar la estructura y preparar documentación. Las soluciones propuestas fueron comprobadas mediante build, lint, pruebas API y revisiones visuales antes de incorporarse.
+
+### Ejemplos de prompts utilizados
+
+1. **Configuración del backend MongoDB:** "Configura el backend para conectarse a MongoDB Atlas mediante Mongoose. Utiliza la base TiendaArko, una URI mediante variables de entorno y prepara el modelo Product sin duplicar ni eliminar datos existentes."
+
+2. **Implementación de fases visuales:** "Continúa con la fase 7 siguiendo el diseño de DESIGN.md. Añade hero, catálogo conectado a MongoDB, filtros, ficha de producto, carrito, FAQ y footer manteniendo el diseño responsive."
+
+3. **Corrección visual y despliegue:** "Revisa que las imágenes del hero tengan coherencia y tamaño completo. Añade el preloader, corrige el menú móvil y prepara el despliegue completo en Vercel sin usar Render."
+
+Las respuestas de la IA se revisaron manualmente y se corrigieron problemas detectados, como conflictos de JSX, rutas privadas, variables de entorno, dependencias de funciones Vercel y proporciones de imágenes.
+
 ## Documentación
 
 - Plan: `docs/PLAN.md` y `PLAN.md`.
