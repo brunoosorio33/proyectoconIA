@@ -134,6 +134,12 @@ GitHub Copilot se utilizó como asistente para generar y revisar código, explic
 
 Las respuestas de la IA se revisaron manualmente y se corrigieron problemas detectados, como conflictos de JSX, rutas privadas, variables de entorno, dependencias de funciones Vercel y proporciones de imágenes.
 
+## Reflexión sobre el desarrollo
+
+El desarrollo de ARKO Store permitió comprender cómo se conectan un frontend React, una API Express y una base de datos MongoDB. También permitió practicar validaciones, estados de carga y error, rutas SPA, control de versiones y despliegue en Vercel.
+
+La inteligencia artificial fue útil para plantear soluciones y resolver errores, pero cada cambio se revisó y se comprobó antes de incorporarlo. Las dificultades principales fueron configurar las variables de entorno, corregir errores de despliegue y mantener coherentes el diseño, las imágenes y la API. Este proceso mostró que la IA puede apoyar el aprendizaje, pero no sustituye la comprobación técnica ni la comprensión del código.
+
 ## Documentación
 
 - Plan: `docs/PLAN.md` y `PLAN.md`.
