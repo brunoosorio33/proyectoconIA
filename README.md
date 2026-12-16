@@ -136,9 +136,11 @@ Las respuestas de la IA se revisaron manualmente y se corrigieron problemas dete
 
 ## Reflexión sobre el desarrollo
 
-El desarrollo de ARKO Store permitió comprender cómo se conectan un frontend React, una API Express y una base de datos MongoDB. También permitió practicar validaciones, estados de carga y error, rutas SPA, control de versiones y despliegue en Vercel.
+El desarrollo de ARKO Store me permitió entender mejor cómo se relacionan las distintas partes de una aplicación web, desde el frontend desarrollado con React hasta la API creada con Express y la base de datos MongoDB. Además, pude poner en práctica aspectos como las validaciones, los estados de carga y error, las rutas SPA, el uso de Git y GitHub y el despliegue en Vercel.
 
-La inteligencia artificial fue útil para plantear soluciones y resolver errores, pero cada cambio se revisó y se comprobó antes de incorporarlo. Las dificultades principales fueron configurar las variables de entorno, corregir errores de despliegue y mantener coherentes el diseño, las imágenes y la API. Este proceso mostró que la IA puede apoyar el aprendizaje, pero no sustituye la comprobación técnica ni la comprensión del código.
+Durante el proyecto, la inteligencia artificial fue una herramienta de apoyo para encontrar soluciones y corregir errores. Sin embargo, fue importante revisar y probar cada modificación antes de aplicarla. Algunas de las mayores dificultades estuvieron relacionadas con la configuración de las variables de entorno, los problemas durante el despliegue y la coordinación entre el diseño, las imágenes y el funcionamiento de la API.
+
+En conclusión, este proyecto me permitió reforzar mis conocimientos y comprobar que la inteligencia artificial puede facilitar el desarrollo y el aprendizaje, aunque es fundamental entender el código y verificar que todo funcione correctamente.
 
 ## Documentación
 
