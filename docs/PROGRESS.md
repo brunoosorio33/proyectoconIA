@@ -106,6 +106,8 @@ Preparación verificada:
 - Express permite configurar los dominios frontend mediante `FRONTEND_URL`.
 - Frontend y backend pasan build o comprobación de sintaxis.
 - El despliegue real, las URLs públicas y las variables secretas requieren acceso externo al proveedor.
+- GitHub quedó actualizado con el commit `afcc1bf` mediante transporte SSH.
+- Vercel CLI y Render CLI no están instalados o autenticados en esta sesión.
 
 ## Fase 11 — Catálogo tecnológico inicial y landing limpia
 

@@ -133,8 +133,8 @@ Estados:
 
 - [x] Crear o configurar el repositorio en GitHub.
 - [x] Configurar el repositorio remoto.
-- [ ] Realizar commits durante el desarrollo.
-- [ ] Subir el código a GitHub.
+- [x] Realizar commits durante el desarrollo.
+- [x] Subir el código a GitHub.
 - [x] Preparar el despliegue del backend.
 - [ ] Configurar las variables de entorno de producción.
 - [ ] Desplegar el backend.
