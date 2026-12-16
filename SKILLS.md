@@ -114,7 +114,17 @@ Se documentarán:
 - Correcciones realizadas manualmente.
 - Conocimientos adquiridos en cada fase.
 
-## 7. Criterio de uso de IA
+## 7. Herramientas utilizadas en el proyecto
+
+- GitHub Copilot: asistencia en generación, revisión y documentación de código.
+- Visual Studio Code: edición y ejecución del proyecto.
+- Git y GitHub: control de versiones y publicación.
+- Vercel: autenticación CLI y despliegue fullstack.
+- MongoDB Atlas: persistencia de productos.
+- npm y Node.js: instalación de dependencias y ejecución.
+- Playwright mediante el navegador integrado: comprobaciones visuales de desktop y móvil.
+
+## 8. Criterio de uso de IA
 
 La inteligencia artificial se utilizará como herramienta de apoyo y aprendizaje, no como sustituto de la comprensión del proyecto.
 

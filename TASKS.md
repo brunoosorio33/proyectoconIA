@@ -147,21 +147,21 @@ Estados:
 
 ## FASE 10 — Documentación y entrega final
 
-- [ ] Completar README.md.
-- [ ] Completar SKILLS.md.
-- [ ] Revisar AGENTS.md.
-- [ ] Actualizar PLAN.md si hay cambios de alcance.
-- [ ] Mantener actualizado TASKS.md.
-- [ ] Completar docs/ARCHITECTURE.md.
-- [ ] Completar docs/PROGRESS.md.
-- [ ] Documentar las herramientas de IA utilizadas.
-- [ ] Registrar los prompts más relevantes.
-- [ ] Documentar las partes del código generadas o sugeridas por IA.
-- [ ] Registrar los errores encontrados y sus correcciones.
-- [ ] Documentar las decisiones tomadas durante el desarrollo.
-- [ ] Revisar los requisitos de la PEC.
-- [ ] Comprobar que el repositorio está actualizado.
-- [ ] Preparar la entrega final.
+- [x] Completar README.md.
+- [x] Completar SKILLS.md.
+- [x] Revisar AGENTS.md.
+- [x] Actualizar PLAN.md si hay cambios de alcance.
+- [x] Mantener actualizado TASKS.md.
+- [x] Completar docs/ARCHITECTURE.md.
+- [x] Completar docs/PROGRESS.md.
+- [x] Documentar las herramientas de IA utilizadas.
+- [x] Registrar los prompts más relevantes.
+- [x] Documentar las partes del código generadas o sugeridas por IA.
+- [x] Registrar los errores encontrados y sus correcciones.
+- [x] Documentar las decisiones tomadas durante el desarrollo.
+- [x] Revisar los requisitos de la PEC.
+- [x] Comprobar que el repositorio está actualizado.
+- [x] Preparar la entrega final.
 
 ## FASE 11 — Catálogo tecnológico inicial y landing limpia
 

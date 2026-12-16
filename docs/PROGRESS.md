@@ -167,3 +167,17 @@ Avances verificados:
 - Al cargar la página desde cero aparece el monograma ARKO con barra de progreso durante aproximadamente 3 segundos.
 - Navegar por secciones del header no vuelve a mostrar el preloader.
 - Build y lint pasan sin errores después de separar el preloader en componentes independientes.
+
+## Fase 10 — Documentación y entrega final
+
+Estado: completada.
+
+Avances verificados:
+
+- README actualizado con URL pública, instalación, scripts, variables y endpoints.
+- SKILLS actualizado con herramientas utilizadas y aprendizaje técnico.
+- Arquitectura actualizada con despliegue Vercel y comunicación monodominio.
+- Se documentaron prompts, herramientas, decisiones y correcciones en `EXTRAS.md`.
+- Se conservaron evidencias de pruebas CRUD y comprobaciones visuales en `tests/`.
+- GitHub contiene la aplicación completa y las instrucciones de ejecución.
+- Aplicación publicada y comprobada en `https://arko-store.vercel.app`.

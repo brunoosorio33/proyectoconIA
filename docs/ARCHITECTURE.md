@@ -72,6 +72,20 @@ El frontend deberá representar estados de carga, ausencia de resultados, error 
 - Error: mensaje comprensible y opción de reintentar.
 - Éxito: confirmación visual, por ejemplo al añadir un producto al carrito.
 
+## Despliegue en Vercel
+
+La aplicación se despliega como proyecto fullstack en un mismo dominio:
+
+- `https://arko-store.vercel.app`: frontend React y rutas SPA.
+- `/api/*`: funciones Vercel que ejecutan Express y Mongoose.
+- `/api/health`: comprobación pública de salud.
+- `/api/products`: API CRUD de productos.
+- `MONGO_URI`: secreto de producción.
+- `MONGO_DB_NAME`: `TiendaArko`.
+- `VITE_API_URL`: `/api`.
+
+La configuración está definida en `vercel.json` y la adaptación Express está en `api/index.js`.
+
 ## Decisiones para el backend
 
 El backend conservará responsabilidades separadas:
