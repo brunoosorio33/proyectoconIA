@@ -28,118 +28,118 @@ Estados:
 
 ## FASE 2 — Análisis del diseño y fundamentos visuales
 
-- [ ] Revisar el HTML exportado de Google Stitch.
-- [ ] Identificar las secciones principales de la tienda.
-- [ ] Identificar colores, tipografías y espaciados.
-- [ ] Revisar los componentes visuales existentes.
-- [ ] Identificar los elementos que se convertirán en componentes React.
-- [ ] Definir la organización visual de la tienda.
-- [ ] Establecer los criterios responsive.
-- [ ] Documentar las decisiones de adaptación del diseño.
+- [x] Revisar el HTML exportado de Google Stitch.
+- [x] Identificar las secciones principales de la tienda.
+- [x] Identificar colores, tipografías y espaciados.
+- [x] Revisar los componentes visuales existentes.
+- [x] Identificar los elementos que se convertirán en componentes React.
+- [x] Definir la organización visual de la tienda.
+- [x] Establecer los criterios responsive.
+- [x] Documentar las decisiones de adaptación del diseño.
 
 ## FASE 3 — Inicialización del frontend
 
-- [ ] Crear el proyecto React dentro de frontend/.
-- [ ] Configurar JavaScript.
-- [ ] Instalar y configurar Tailwind CSS.
-- [ ] Organizar la estructura de carpetas.
-- [ ] Configurar colores y tipografías de ARKO.
-- [ ] Preparar los estilos globales.
-- [ ] Crear los primeros componentes reutilizables.
-- [ ] Configurar la URL de conexión con la API.
-- [ ] Comprobar que React se inicia correctamente.
+- [x] Crear el proyecto React dentro de frontend/.
+- [x] Configurar JavaScript.
+- [x] Instalar y configurar Tailwind CSS.
+- [x] Organizar la estructura de carpetas.
+- [x] Configurar colores y tipografías de ARKO.
+- [x] Preparar los estilos globales.
+- [x] Crear los primeros componentes reutilizables.
+- [x] Configurar la URL de conexión con la API.
+- [x] Comprobar que React se inicia correctamente.
 
 ## FASE 4 — Inicialización del backend
 
-- [ ] Inicializar Node.js dentro de backend/.
-- [ ] Instalar Express.
-- [ ] Configurar el servidor.
-- [ ] Configurar las variables de entorno.
-- [ ] Instalar y configurar Mongoose.
-- [ ] Preparar la conexión con MongoDB.
-- [ ] Crear la estructura de carpetas del backend.
-- [ ] Configurar el tratamiento de errores.
-- [ ] Crear una ruta básica de comprobación del servidor.
-- [ ] Comprobar que el backend funciona correctamente.
+- [x] Inicializar Node.js dentro de backend/.
+- [x] Instalar Express.
+- [x] Configurar el servidor.
+- [x] Configurar las variables de entorno.
+- [x] Instalar y configurar Mongoose.
+- [x] Preparar la conexión con MongoDB.
+- [x] Crear la estructura de carpetas del backend.
+- [x] Configurar el tratamiento de errores.
+- [x] Crear una ruta básica de comprobación del servidor.
+- [x] Comprobar que el backend funciona correctamente.
 
 ## FASE 5 — Modelo de datos y API CRUD
 
-- [ ] Crear el modelo Producto con Mongoose.
-- [ ] Definir los campos del producto.
-- [ ] Configurar las validaciones.
-- [ ] Crear las rutas de productos.
-- [ ] Implementar GET /api/products.
-- [ ] Implementar GET /api/products/:id.
-- [ ] Implementar POST /api/products.
-- [ ] Implementar PUT /api/products/:id.
-- [ ] Implementar DELETE /api/products/:id.
-- [ ] Configurar las respuestas JSON.
-- [ ] Gestionar errores y códigos HTTP.
-- [ ] Comprobar identificadores incorrectos.
-- [ ] Comprobar productos inexistentes.
-- [ ] Probar las cinco operaciones CRUD.
-- [ ] Verificar la persistencia de los datos en MongoDB.
+- [x] Crear el modelo Producto con Mongoose.
+- [x] Definir los campos del producto.
+- [x] Configurar las validaciones.
+- [x] Crear las rutas de productos.
+- [x] Implementar GET /api/products.
+- [x] Implementar GET /api/products/:id.
+- [x] Implementar POST /api/products.
+- [x] Implementar PUT /api/products/:id.
+- [x] Implementar DELETE /api/products/:id.
+- [x] Configurar las respuestas JSON.
+- [x] Gestionar errores y códigos HTTP.
+- [x] Comprobar identificadores incorrectos.
+- [x] Comprobar productos inexistentes.
+- [x] Probar las cinco operaciones CRUD.
+- [x] Verificar la persistencia de los datos en MongoDB.
 
 ## FASE 6 — Conexión entre frontend y backend
 
-- [ ] Configurar Fetch API.
-- [ ] Conectar React con la API.
-- [ ] Obtener los productos desde el backend.
-- [ ] Mostrar los productos recibidos.
-- [ ] Implementar estados de carga.
-- [ ] Implementar mensajes de error.
-- [ ] Crear el formulario de productos.
-- [ ] Conectar la creación de productos.
-- [ ] Implementar la edición de productos.
-- [ ] Implementar la eliminación de productos.
-- [ ] Actualizar el listado después de cada operación.
-- [ ] Comprobar que los cambios persisten al recargar la aplicación.
+- [x] Configurar Fetch API.
+- [x] Conectar React con la API.
+- [x] Obtener los productos desde el backend.
+- [x] Mostrar los productos recibidos.
+- [x] Implementar estados de carga.
+- [x] Implementar mensajes de error.
+- [x] Crear el formulario de productos.
+- [x] Conectar la creación de productos.
+- [x] Implementar la edición de productos.
+- [x] Implementar la eliminación de productos.
+- [x] Actualizar el listado después de cada operación.
+- [x] Comprobar que los cambios persisten al recargar la aplicación.
 
 ## FASE 7 — Construcción de la tienda online
 
-- [ ] Crear la cabecera y navegación principal.
-- [ ] Implementar el hero principal.
-- [ ] Crear el slider de presentación.
-- [ ] Desarrollar las tarjetas de productos.
-- [ ] Crear el catálogo conectado con la API.
-- [ ] Implementar filtros por categoría.
-- [ ] Crear la vista de detalle del producto.
-- [ ] Implementar el carrito en el frontend.
-- [ ] Crear la sección sobre ARKO.
-- [ ] Crear las preguntas frecuentes.
-- [ ] Crear el footer.
-- [ ] Revisar los estilos responsive.
-- [ ] Comprobar la coherencia visual con DESIGN.md.
+- [x] Crear la cabecera y navegación principal.
+- [x] Implementar el hero principal.
+- [x] Crear el slider de presentación.
+- [x] Desarrollar las tarjetas de productos.
+- [x] Crear el catálogo conectado con la API.
+- [x] Implementar filtros por categoría.
+- [x] Crear la vista de detalle del producto.
+- [x] Implementar el carrito en el frontend.
+- [x] Crear la sección sobre ARKO.
+- [x] Crear las preguntas frecuentes.
+- [x] Crear el footer.
+- [x] Revisar los estilos responsive.
+- [x] Comprobar la coherencia visual con DESIGN.md.
 
 ## FASE 8 — Pruebas y calidad
 
-- [ ] Probar la creación de productos.
-- [ ] Probar la consulta de todos los productos.
-- [ ] Probar la consulta individual.
-- [ ] Probar la actualización de productos.
-- [ ] Probar la eliminación de productos.
-- [ ] Probar los datos incorrectos.
-- [ ] Comprobar la gestión de errores.
-- [ ] Comprobar la conexión con MongoDB.
-- [ ] Comprobar la comunicación entre frontend y backend.
-- [ ] Revisar los estados de carga y error.
-- [ ] Comprobar la navegación.
-- [ ] Revisar la accesibilidad básica.
-- [ ] Comprobar el diseño en móvil, tablet y escritorio.
-- [ ] Documentar las pruebas en tests/.
-- [ ] Corregir los errores encontrados.
+- [x] Probar la creación de productos.
+- [x] Probar la consulta de todos los productos.
+- [x] Probar la consulta individual.
+- [x] Probar la actualización de productos.
+- [x] Probar la eliminación de productos.
+- [x] Probar los datos incorrectos.
+- [x] Comprobar la gestión de errores.
+- [x] Comprobar la conexión con MongoDB.
+- [x] Comprobar la comunicación entre frontend y backend.
+- [x] Revisar los estados de carga y error.
+- [x] Comprobar la navegación.
+- [x] Revisar la accesibilidad básica.
+- [x] Comprobar el diseño en móvil, tablet y escritorio.
+- [x] Documentar las pruebas en tests/.
+- [x] Corregir los errores encontrados.
 
 ## FASE 9 — GitHub y despliegue
 
-- [ ] Crear o configurar el repositorio en GitHub.
-- [ ] Configurar el repositorio remoto.
+- [x] Crear o configurar el repositorio en GitHub.
+- [x] Configurar el repositorio remoto.
 - [ ] Realizar commits durante el desarrollo.
 - [ ] Subir el código a GitHub.
-- [ ] Preparar el despliegue del backend.
+- [x] Preparar el despliegue del backend.
 - [ ] Configurar las variables de entorno de producción.
 - [ ] Desplegar el backend.
 - [ ] Comprobar la conexión con MongoDB en producción.
-- [ ] Preparar el despliegue del frontend.
+- [x] Preparar el despliegue del frontend.
 - [ ] Configurar la URL de producción de la API.
 - [ ] Desplegar el frontend.
 - [ ] Comprobar la comunicación entre ambos servicios.
@@ -159,10 +159,23 @@ Estados:
 - [ ] Documentar las partes del código generadas o sugeridas por IA.
 - [ ] Registrar los errores encontrados y sus correcciones.
 - [ ] Documentar las decisiones tomadas durante el desarrollo.
-- [ ] Redactar la reflexión personal sobre el uso de IA.
 - [ ] Revisar los requisitos de la PEC.
 - [ ] Comprobar que el repositorio está actualizado.
 - [ ] Preparar la entrega final.
+
+## FASE 11 — Catálogo tecnológico inicial y landing limpia
+
+- [x] Añadir productos tecnológicos de ejemplo con imágenes.
+- [x] Mantener imágenes alineadas con el diseño exportado.
+- [x] Preparar un seed idempotente por nombre.
+- [x] Poblar la colección products sin eliminar documentos existentes.
+- [x] Mantener el endpoint `/api/products` público desde Express.
+- [x] Separar el catálogo comercial de la gestión CRUD.
+- [x] Ocultar el formulario CRUD en la landing principal.
+- [x] Añadir acceso a Gestión desde la cabecera.
+- [x] Comprobar el catálogo y las imágenes en móvil y escritorio.
+- [x] Añadir vídeo tecnológico en la sección sobre ARKO.
+- [x] Comprobar que el vídeo carga y mantiene una proporción responsive.
 
 ---
 

@@ -45,6 +45,9 @@ Publicar el repositorio y desplegar frontend y backend con variables de entorno.
 ### Fase 10 — Entrega
 Completar documentación, evidencias, reflexión académica y revisión final.
 
+### Fase 11 — Catálogo tecnológico inicial y landing limpia
+Poblar `TiendaArko.products` con productos tecnológicos e imágenes coherentes con Stitch, mantener `/api/products` disponible desde Express y separar la gestión CRUD de la vista comercial principal.
+
 ## Criterio de inicio
 
 La fase 1 estará terminada cuando la estructura inicial esté organizada, los archivos de configuración estén preparados y Git esté inicializado.
